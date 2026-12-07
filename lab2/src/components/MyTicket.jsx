@@ -10,6 +10,7 @@ const MyTicket = () => {
           <td>Ticket price </td>
           <td>Total price</td>
         </th>
+        <tbody></tbody>
       </table>
     </div>
   );
